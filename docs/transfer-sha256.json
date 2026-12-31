@@ -1,0 +1,38 @@
+[
+  {
+    "file": "Dockerfile",
+    "staged_sha256": "657cce68187757f985fed56923b185f52679a4799f493327d29f6e75187f8772",
+    "published_source_sha256": "657cce68187757f985fed56923b185f52679a4799f493327d29f6e75187f8772",
+    "state": "unchanged"
+  },
+  {
+    "file": "docs/licenses/packaging-LICENSE",
+    "staged_sha256": "0a3ffdfc4f368b76ae1140b5fbe2f2f69ee76ee00a3024e8a09ca9b2e265186f",
+    "published_source_sha256": "0a3ffdfc4f368b76ae1140b5fbe2f2f69ee76ee00a3024e8a09ca9b2e265186f",
+    "state": "unchanged"
+  },
+  {
+    "file": "docs/licenses/runtime-LICENSE",
+    "staged_sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+    "published_source_sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+    "state": "unchanged"
+  },
+  {
+    "file": "docs/package-provenance.tsv",
+    "staged_sha256": "042da8e7aeb693934798fe48d1b9633beb43ef640ec3a512f01aa4ac471e0d60",
+    "published_source_sha256": "042da8e7aeb693934798fe48d1b9633beb43ef640ec3a512f01aa4ac471e0d60",
+    "state": "unchanged"
+  },
+  {
+    "file": "tests/smoke.sh",
+    "staged_sha256": "65007639814de951bce4857cece97f427f4de5fc6419334395e6c61eae9fc8dc",
+    "published_source_sha256": "65007639814de951bce4857cece97f427f4de5fc6419334395e6c61eae9fc8dc",
+    "state": "unchanged"
+  },
+  {
+    "file": "recipe.json",
+    "staged_sha256": "ed476019f5df83b38d138beca5b9d7497312eeb75a20d9c7da2214fda422aa85",
+    "published_source_sha256": "ef5594f59a0c54b196dd767d14a093e55b76560db71782f77ba13a1d068e8560",
+    "state": "text transfer"
+  }
+]

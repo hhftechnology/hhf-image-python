@@ -1,0 +1,55 @@
+{
+  "slug": "python",
+  "variant": "default",
+  "target": "",
+  "source_image": "docker.io/library/python:3.15-slim-trixie@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a",
+  "source_index_digest": "sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a",
+  "source_amd64_manifest": "sha256:82b100fe5a2c095d1a0fa420414f8a0aff2703543f886fa20938c1b75aceeb20",
+  "source_revision": "f1fcb08066ab2a5cddd2de42570e6e7d737d0488",
+  "source_url": "https://github.com/docker-library/python",
+  "upstream_version": "3.15.3",
+  "license": "Official package recipe MIT; CPython exact PSF/historical license, 3c3c05ec04b647b404a16fc93ec6ab8bd2e1e2d3.",
+  "release_status": "HOLD: Debian/CPython/ensurepip notices and package/source obligations, PSF trademark policy.",
+  "platforms_defined": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "platforms_tested": [
+    "linux/amd64"
+  ],
+  "test": "tests/smoke.sh",
+  "image_tag": "hhf-factory-batch3/python:local-20261231",
+  "status": "LOCAL_SMOKE_PASS",
+  "source_arm64_manifest": "sha256:51cb33aca369fafe021071cb6e9d6f0ca0c5d3aa2eb26bf67cf5a21e6a6d535b",
+  "source_artifact_type": "official OCI index (base-derived, no full distribution source rebuild)",
+  "source_archive_sha256": null,
+  "dependencies": [],
+  "recipe_implementation_license": "HHF independently authored recipe; owner-selected publication license pending",
+  "publication_approved": false,
+  "release_gates": [
+    "Native ARM64 absent",
+    "Exact digest security scan+SBOM+attestation absent",
+    "Complete source redistribution obligations and required notices/copyright unverified",
+    "Public and private registry collision/permissions final check absent",
+    "Owner publication approval absent"
+  ],
+  "policy_sources": [
+    "https://www.python.org/psf/trademarks/"
+  ],
+  "runtime_source_url": "https://github.com/python/cpython",
+  "runtime_source_revision": "3c3c05ec04b647b404a16fc93ec6ab8bd2e1e2d3",
+  "tested_image_id": "sha256:a9bb9a8d392c46720df784dda27b8188bd78787b415ac9d0e7a24781e81c5ef6",
+  "tested_image_architecture": "amd64",
+  "tested_image_user": "1000:1000",
+  "tested_image_size_bytes": 44545557,
+  "native_build_exit": 0,
+  "native_smoke_exit": 0,
+  "evidence": "final-smoke.log",
+  "files_sha256": {
+    "Dockerfile": "657cce68187757f985fed56923b185f52679a4799f493327d29f6e75187f8772",
+    "docs/licenses/packaging-LICENSE": "0a3ffdfc4f368b76ae1140b5fbe2f2f69ee76ee00a3024e8a09ca9b2e265186f",
+    "docs/licenses/runtime-LICENSE": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+    "docs/package-provenance.tsv": "042da8e7aeb693934798fe48d1b9633beb43ef640ec3a512f01aa4ac471e0d60",
+    "tests/smoke.sh": "65007639814de951bce4857cece97f427f4de5fc6419334395e6c61eae9fc8dc"
+  }
+}

@@ -1,0 +1,8 @@
+docs/
+tests/
+README.md
+NOTICE.md
+recipe.json
+
+.git/
+.github/
