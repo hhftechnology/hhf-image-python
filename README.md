@@ -12,9 +12,9 @@ Reviewed recipe: [`fda9f669ec432857fa79868433ef0dc067b42354`](https://github.com
 
 ## Provenance and license
 
-- Official source: <https://github.com/python/cpython>
+- Upstream source repository: <https://github.com/python/cpython>
 - Source revision: `3c3c05ec04b647b404a16fc93ec6ab8bd2e1e2d3`
-- Source digest: `sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a`
+- Base image OCI digest: `sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a`
 - Build foundation: official\-base\-derived
 - License and redistribution: HHF independently authored recipe; publication license choice pending\. Original official packaging MIT and CPython PSF/historical license texts retained in docs/licenses; Debian/CPython/ensurepip notices, corresponding source and trademark review remain held\.
 - Retain all applicable copyright, license and notice files. Public recipe source does not itself authorize binary redistribution.
@@ -27,13 +27,20 @@ Reviewed recipe: [`fda9f669ec432857fa79868433ef0dc067b42354`](https://github.com
 
 ## Local build and test
 
-Use a native machine matching the selected platform and check out the exact reviewed recipe commit above. These commands build/test a local candidate; they do not publish it.
+Use a native machine matching the selected platform. Keep this documentation checkout (including any generated Compose file) and create a separate worktree at the exact reviewed recipe commit. These commands build/test a local candidate; they do not publish it.
+
+```sh
+git worktree add --detach ../hhf-image-python-reviewed fda9f669ec432857fa79868433ef0dc067b42354
+```
 
 **default:**
 
 ```sh
-docker build -f Dockerfile -t hhf-local/python:candidate .
-sh tests/smoke.sh hhf-local/python:candidate
+(
+  cd ../hhf-image-python-reviewed
+  docker build -f Dockerfile -t hhf-local/python:candidate .
+  sh tests/smoke.sh hhf-local/python:candidate
+)
 ```
 
 ## Verification evidence
